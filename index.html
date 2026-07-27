@@ -1,0 +1,680 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hope | Portfolio</title>
+<link rel="stylesheet" href="style.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<header>
+
+  <div class="logo">Hope</div>
+
+  <nav>
+    <a href="#home" data-section="home" class="active">Home</a>
+    <a href="#skills" data-section="skills">Skills</a>
+    <a href="#projects" data-section="projects">Projects</a>
+    <a href="#contact" data-section="contact">Contact</a>
+  </nav>
+
+  <div class="search">
+    <input type="text" placeholder="Search...">
+  </div>
+
+</header>
+
+<main>
+
+  <!-- HOME -->
+  <section id="home" class="page-section active">
+
+    <section class="hero">
+      <img id="hero-img" src="" alt="Featured car">
+
+      <div class="overlay fade-in">
+        <p class="eyebrow">Welcome to my portfolio</p>
+        <h1>Hi, I'm VANIDU</h1>
+        <p>I build things for the web with Python, JavaScript, HTML and CSS.</p>
+        <button id="view-work-btn">View My Work</button>
+      </div>
+    </section>
+
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="page-section">
+    <h2 class="section-title">Skills</h2>
+    <p class="section-sub">Languages and tools I have hands-on experience with.</p>
+
+    <div class="skills-grid">
+
+      <div class="skill-card slide-left">
+        <div class="skill-icon">Py</div>
+        <h3>Python</h3>
+        <p>Scripting, automation, and backend logic.</p>
+      </div>
+
+      <div class="skill-card slide-left">
+        <div class="skill-icon">JS</div>
+        <h3>JavaScript</h3>
+        <p>Interactive, dynamic front-end behavior.</p>
+      </div>
+
+      <div class="skill-card slide-right">
+        <div class="skill-icon">H5</div>
+        <h3>HTML</h3>
+        <p>Semantic, accessible page structure.</p>
+      </div>
+
+      <div class="skill-card slide-right">
+        <div class="skill-icon">C3</div>
+        <h3>CSS</h3>
+        <p>Layout, responsive design, and animation.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="page-section">
+    <h2 class="section-title">Projects</h2>
+    <p class="section-sub">A few things I've built. Swap these in for your own.</p>
+
+    <div class="articles">
+
+      <div class="card zoom">
+        <div class="image-box">
+          <img src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?auto=format&fit=crop&w=800&q=80" alt="Project one">
+        </div>
+        <h2>Project One</h2>
+        <p>Short description of what this project does and the stack used.</p>
+      </div>
+
+      <div class="card zoom">
+        <div class="image-box">
+          <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=800&q=80" alt="Project two">
+        </div>
+        <h2>Project Two</h2>
+        <p>Short description of what this project does and the stack used.</p>
+      </div>
+
+      <div class="card zoom">
+        <div class="image-box">
+          <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=800&q=80" alt="Project three">
+        </div>
+        <h2>Project Three</h2>
+        <p>Short description of what this project does and the stack used.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="page-section">
+    <h2 class="section-title">Contact</h2>
+    <p class="section-sub">Have a question or want to work together? Reach out.</p>
+
+    <form class="contact-form" id="contact-form">
+      <input type="text" placeholder="Your name" required>
+      <input type="email" placeholder="Your email" required>
+      <textarea rows="5" placeholder="Your message" required></textarea>
+      <button type="submit" class="btn pulse">Send Message</button>
+    </form>
+
+    <p id="contact-note" class="contact-note"></p>
+  </section>
+
+</main>
+
+<footer>
+  <div class="footer-grid">
+    <div>
+      <h3>Hope</h3>
+      <p>Building things with code, one project at a time.</p>
+    </div>
+    <div>
+      <h3>Navigate</h3>
+      <a href="#home" data-section="home">Home</a>
+      <a href="#skills" data-section="skills">Skills</a>
+      <a href="#projects" data-section="projects">Projects</a>
+      <a href="#contact" data-section="contact">Contact</a>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hope | Portfolio</title>
+<style>
+  :root {
+    --blue: #2563eb;
+    --blue-light: #dbeafe;
+    --text-dark: #111827;
+    --text-gray: #6b7280;
+    --bg-light: #f3f4f6;
+    --border: #e5e7eb;
+    --white: #ffffff;
+  }
+
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  body {
+    font-family: "Segoe UI", "Hiragino Kaku Gothic ProN", "Noto Sans JP", Arial, sans-serif;
+    color: var(--text-dark);
+    background: var(--white);
+  }
+
+  /* ---------- Navbar ---------- */
+  header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 60px;
+    border-bottom: 1px solid var(--border);
+    flex-wrap: wrap;
+    gap: 16px;
+  }
+
+  .logo {
+    font-size: 1.6rem;
+    font-weight: 800;
+    letter-spacing: -0.5px;
+  }
+
+  nav ul {
+    list-style: none;
+    display: flex;
+    gap: 40px;
+  }
+
+  nav a {
+    text-decoration: none;
+    color: var(--text-dark);
+    font-weight: 600;
+    font-size: 1rem;
+    padding-bottom: 6px;
+    border-bottom: 2px solid transparent;
+    transition: color 0.2s ease, border-color 0.2s ease;
+  }
+
+  nav a:hover {
+    color: var(--blue);
+  }
+
+  nav a.active {
+    color: var(--blue);
+    border-bottom-color: var(--blue);
+  }
+
+  .search-box input {
+    width: 220px;
+    padding: 10px 16px;
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    font-size: 0.9rem;
+    outline: none;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+  }
+
+  .search-box input:focus {
+    border-color: var(--blue);
+    box-shadow: 0 0 0 3px var(--blue-light);
+  }
+
+  /* ---------- Skills Section ---------- */
+  .skills-section {
+    background: var(--bg-light);
+    padding: 80px 40px;
+    text-align: center;
+  }
+
+  .skills-section h1 {
+    font-size: 2.75rem;
+    font-weight: 800;
+    letter-spacing: -1px;
+    margin-bottom: 16px;
+  }
+
+  .skills-section p.subtitle {
+    color: var(--text-gray);
+    font-size: 1.05rem;
+    margin-bottom: 50px;
+  }
+
+  .skills-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 28px;
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+
+  .skill-card {
+    background: var(--white);
+    border-radius: 16px;
+    padding: 40px 24px;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.05);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    cursor: pointer;
+  }
+
+  .skill-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.08);
+  }
+
+  .skill-card:active {
+    transform: translateY(-2px) scale(0.98);
+  }
+
+  .skill-icon {
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    background: var(--blue-light);
+    color: var(--blue);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    font-size: 1rem;
+    margin: 0 auto 20px;
+  }
+
+  .skill-card h3 {
+    font-size: 1.2rem;
+    font-weight: 700;
+    margin-bottom: 10px;
+  }
+
+  .skill-card p {
+    color: var(--text-gray);
+    font-size: 0.92rem;
+    line-height: 1.5;
+  }
+
+  /* ---------- Responsive ---------- */
+  @media (max-width: 900px) {
+    .skills-grid {
+      grid-template-columns: repeat(2, 1fr);
+    }
+    header {
+      padding: 16px 24px;
+    }
+  }
+
+  @media (max-width: 520px) {
+    .skills-grid {
+      grid-template-columns: 1fr;
+    }
+    .skills-section h1 {
+      font-size: 2rem;
+    }
+    nav ul {
+      gap: 20px;
+    }
+  }
+
+  /* ---------- Modal ---------- */
+  .modal-overlay {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(17, 24, 39, 0.55);
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+    padding: 20px;
+  }
+
+  .modal-overlay.open {
+    display: flex;
+  }
+
+  .modal-box {
+    background: var(--white);
+    border-radius: 20px;
+    max-width: 420px;
+    width: 100%;
+    padding: 40px 32px;
+    text-align: center;
+    position: relative;
+    animation: pop 0.2s ease;
+  }
+
+  @keyframes pop {
+    from { transform: scale(0.92); opacity: 0; }
+    to   { transform: scale(1); opacity: 1; }
+  }
+
+  .modal-close {
+    position: absolute;
+    top: 16px;
+    right: 20px;
+    background: none;
+    border: none;
+    font-size: 1.4rem;
+    color: var(--text-gray);
+    cursor: pointer;
+    line-height: 1;
+  }
+
+  .modal-close:hover {
+    color: var(--text-dark);
+  }
+
+  .modal-icon {
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    background: var(--blue-light);
+    color: var(--blue);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    font-size: 1.1rem;
+    margin: 0 auto 20px;
+  }
+
+  .modal-box h2 {
+    font-size: 1.4rem;
+    font-weight: 800;
+    margin-bottom: 14px;
+  }
+
+  .modal-box p {
+    color: var(--text-gray);
+    font-size: 0.95rem;
+    line-height: 1.6;
+    margin-bottom: 18px;
+  }
+
+  .modal-level {
+    display: inline-block;
+    background: var(--blue-light);
+    color: var(--blue);
+    font-weight: 700;
+    font-size: 0.85rem;
+    padding: 6px 16px;
+    border-radius: 999px;
+  }
+</style>
+</head>
+<body>
+
+  <header>
+    <div class="logo">Hope</div>
+    <nav>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#skills" class="active">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="search-box">
+      <input type="text" placeholder="Search...">
+    </div>
+  </header>
+
+  <section class="skills-section" id="skills">
+    <h1>Skills</h1>
+    <p class="subtitle">Languages and tools I have hands-on experience with.</p>
+
+    <div class="skills-grid">
+      <div class="skill-card" data-skill="python">
+        <div class="skill-icon">Py</div>
+        <h3>Python</h3>
+        <p>Scripting, automation, and backend logic.</p>
+      </div>
+      <div class="skill-card" data-skill="javascript">
+        <div class="skill-icon">JS</div>
+        <h3>JavaScript</h3>
+        <p>Interactive, dynamic front-end behavior.</p>
+      </div>
+      <div class="skill-card" data-skill="html">
+        <div class="skill-icon">H5</div>
+        <h3>HTML</h3>
+        <p>Semantic, accessible page structure.</p>
+      </div>
+      <div class="skill-card" data-skill="css">
+        <div class="skill-icon">C3</div>
+        <h3>CSS</h3>
+        <p>Layout, responsive design, and animation.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ---------- Modal ---------- -->
+  <div class="modal-overlay" id="modalOverlay">
+    <div class="modal-box">
+      <button class="modal-close" id="modalClose">&times;</button>
+      <div class="modal-icon" id="modalIcon"></div>
+      <h2 id="modalTitle"></h2>
+      <p id="modalText"></p>
+      <span class="modal-level" id="modalLevel"></span>
+    </div>
+  </div>
+
+<script>
+  const skillData = {
+    python: {
+      icon: "Py",
+      title: "Python",
+      text: "Used for scripting, automation, and backend logic — including small tools, data handling scripts, and simple APIs.",
+      level: "Hands-on experience"
+    },
+    javascript: {
+      icon: "JS",
+      title: "JavaScript",
+      text: "Used to build interactive, dynamic front-end behavior — DOM manipulation, event handling, and simple app logic.",
+      level: "Hands-on experience"
+    },
+    html: {
+      icon: "H5",
+      title: "HTML",
+      text: "Used to structure semantic, accessible pages that work well with screen readers and search engines.",
+      level: "Hands-on experience"
+    },
+    css: {
+      icon: "C3",
+      title: "CSS",
+      text: "Used for layout, responsive design, and animation — including Flexbox, Grid, and custom transitions.",
+      level: "Hands-on experience"
+    }
+  };
+
+  const overlay = document.getElementById("modalOverlay");
+  const modalIcon = document.getElementById("modalIcon");
+  const modalTitle = document.getElementById("modalTitle");
+  const modalText = document.getElementById("modalText");
+  const modalLevel = document.getElementById("modalLevel");
+  const closeBtn = document.getElementById("modalClose");
+
+  document.querySelectorAll(".skill-card").forEach(card => {
+    card.addEventListener("click", () => {
+      const data = skillData[card.dataset.skill];
+      if (!data) return;
+      modalIcon.textContent = data.icon;
+      modalTitle.textContent = data.title;
+      modalText.textContent = data.text;
+      modalLevel.textContent = data.level;
+      overlay.classList.add("open");
+    });
+  });
+
+  function closeModal() {
+    overlay.classList.remove("open");
+  }
+
+  closeBtn.addEventListener("click", closeModal);
+  overlay.addEventListener("click", (e) => {
+    if (e.target === overlay) closeModal();
+  });
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape") closeModal();
+  });
+</script>
+
+</body>
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>dreame | Portfolio</title>
+<style>
+  :root {
+    --blue: #2563eb;
+    --blue-light: #dbeafe;
+    --text-dark: #111827;
+    --text-gray: #6b7280;
+    --bg-light: #f3f4f6;
+    --border: #e5e7eb;
+    --white: #ffffff;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: "Segoe UI", "Hiragino Kaku Gothic ProN", "Noto Sans JP", Arial, sans-serif;
+    color: var(--text-dark);
+    background: var(--white);
+  }
+
+  /* ---------- Navbar ---------- */
+  header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 60px;
+    border-bottom: 1px solid var(--border);
+    flex-wrap: wrap;
+    gap: 16px;
+  }
+
+  .logo { font-size: 1.6rem; font-weight: 800; letter-spacing: -0.5px; }
+
+  nav ul { list-style: none; display: flex; gap: 40px; }
+
+  nav a {
+    text-decoration: none;
+    color: var(--text-dark);
+    font-weight: 600;
+    font-size: 1rem;
+    padding-bottom: 6px;
+    border-bottom: 2px solid transparent;
+    transition: color 0.2s ease, border-color 0.2s ease;
+    cursor: pointer;
+  }
+
+  nav a:hover { color: var(--blue); }
+
+  nav a.active { color: var(--blue); border-bottom-color: var(--blue); }
+
+  .search-box input {
+    width: 220px;
+    padding: 10px 16px;
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    font-size: 0.9rem;
+    outline: none;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+  }
+
+  .search-box input:focus {
+    border-color: var(--blue);
+    box-shadow: 0 0 0 3px var(--blue-light);
+  }
+
+  /* ---------- Skills Section ---------- */
+  .skills-section { background: var(--bg-light); padding: 80px 40px; text-align: center; }
+  .skills-section h1 { font-size: 2.75rem; font-weight: 800; letter-spacing: -1px; margin-bottom: 16px; }
+  .skills-section p.subtitle { color: var(--text-gray); font-size: 1.05rem; margin-bottom: 50px; }
+
+  .skills-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 28px;
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+
+  .skill-card {
+    background: var(--white);
+    border-radius: 16px;
+    padding: 40px 24px;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.05);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    cursor: pointer;
+  }
+
+  .skill-card:hover { transform: translateY(-6px); box-shadow: 0 12px 24px rgba(0, 0, 0, 0.08); }
+  .skill-card:active { transform: translateY(-2px) scale(0.98); }
+
+  .skill-icon {
+    width: 56px; height: 56px; border-radius: 50%;
+    background: var(--blue-light); color: var(--blue);
+    display: flex; align-items: center; justify-content: center;
+    font-weight: 700; font-size: 1rem; margin: 0 auto 20px;
+  }
+
+  .skill-card h3 { font-size: 1.2rem; font-weight: 700; margin-bottom: 10px; }
+  .skill-card p { color: var(--text-gray); font-size: 0.92rem; line-height: 1.5; }
+
+  @media (max-width: 900px) {
+    .skills-grid { grid-template-columns: repeat(2, 1fr); }
+    header { padding: 16px 24px; }
+  }
+
+  @media (max-width: 520px) {
+    .skills-grid { grid-template-columns: 1fr; }
+    .skills-section h1 { font-size: 2rem; }
+    nav ul { gap: 20px; }
+  }
+
+  /* ---------- Modal ---------- */
+  .modal-overlay {
+    display: none; position: fixed; inset: 0;
+    background: rgba(17, 24, 39, 0.55);
+    align-items: center; justify-content: center;
+    z-index: 1000; padding: 20px;
+  }
+  .modal-overlay.open { display: flex; }
+
+  .modal-box {
+    background: var(--white); border-radius: 20px;
+    max-width: 420px; width: 100%; padding: 40px 32px;
+    text-align: center; position: relative;
+    animation: pop 0.2s ease;
+  }
+
+  @keyframes pop {
+    from { transform: scale(0.92); opacity: 0; }
+    to   { transform: scale(1); opacity: 1; }
+  }
+
+  .modal-close {
+    position: absolute; top: 16px; right: 20px;
+    background: none; border: none; font-size: 1.4rem;
+    color: var(--text-gray); cursor: pointer; line-height: 1;
+  }
+  .modal-close:hover { color: var(--text-dark); }
+
+  .modal-icon {
